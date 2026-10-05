@@ -146,6 +146,14 @@ Hi, I'm **Tamil Selvan K** — a passionate **Full Stack Developer** and **Softw
 
 ---
 
+## 🌟 My Contributions in Open Source
+
+- 🔴 **[node-redis](https://github.com/redis/node-redis)** — Official Redis client for Node.js
+
+<br />
+
+---
+
 ## 📊 GitHub Statistics & Coding Activity
 
   <br />
